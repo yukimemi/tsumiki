@@ -82,7 +82,7 @@ export function TaskRow(props: {
         className={[
           "flex min-h-tap min-w-0 flex-1 items-center gap-3 rounded-card px-2 py-1 text-left",
           "transition-colors active:bg-sunk",
-          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper",
+          "focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper",
         ].join(" ")}
       >
         <span className="flex-none text-3xl" aria-hidden="true">
@@ -143,7 +143,7 @@ export function TaskRow(props: {
         className={[
           "grid h-11 w-11 flex-none place-items-center self-center rounded-pill border-2 text-xl font-bold",
           "transition-transform active:scale-95 disabled:active:scale-100",
-          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper",
+          "focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper",
           state === "approved"
             ? "border-done bg-done text-paper"
             : state === "pending"

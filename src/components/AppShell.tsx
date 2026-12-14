@@ -60,7 +60,7 @@ export function AppShell({
 
   return (
     <div className="flex min-h-0 flex-1 flex-col">
-      <header className="safe-t sticky top-0 z-20 flex-none border-b border-rule bg-panel/95 backdrop-blur">
+      <header className="safe-t sticky top-0 z-20 flex-none border-b border-rule bg-panel/95 backdrop-blur-sm">
         <div className="safe-x flex min-h-tap items-center gap-2 px-3 py-2">
           {me ? <Avatar info={me.info} size="sm" /> : null}
 

@@ -211,7 +211,7 @@ export function FamilyScreen(): JSX.Element {
         <div className="space-y-4">
           {[...groups].map(([dateKey, entries]) => (
             <section key={dateKey} aria-label={`${groupLabel(dateKey, today)}の きろく`}>
-              <h3 className="sticky top-0 z-10 -mx-3 mb-2 bg-paper/95 px-3 py-1 text-sm font-bold text-muted backdrop-blur">
+              <h3 className="sticky top-0 z-10 -mx-3 mb-2 bg-paper/95 px-3 py-1 text-sm font-bold text-muted backdrop-blur-sm">
                 {groupLabel(dateKey, today)}
               </h3>
               <ul className="space-y-2">

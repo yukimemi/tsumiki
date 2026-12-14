@@ -19,7 +19,7 @@ import type { MemberInfo } from "../types";
  */
 
 const FOCUS_RING =
-  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper";
+  "focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper";
 
 /** Semantic colouring, restricted to the slots that carry meaning. */
 export type Tone = "neutral" | "coin" | "done" | "wait" | "late" | "self";
@@ -253,7 +253,7 @@ export function Sheet({ open, onClose, title, children, footer }: SheetProps) {
         aria-modal="true"
         aria-labelledby={title ? titleId : undefined}
         tabIndex={-1}
-        className="sheet-panel animate-sheet-slide-up relative flex max-h-[88dvh] w-full max-w-md flex-col outline-none"
+        className="sheet-panel animate-sheet-slide-up relative flex max-h-[88dvh] w-full max-w-md flex-col outline-hidden"
       >
         <div className="flex items-center gap-2 px-4 pt-3">
           <div className="sheet-grip mx-auto" aria-hidden="true" />

@@ -64,7 +64,7 @@ export function MonthCalendar(props: {
               aria-label={`${cell.dateKey}、${cell.count}件`}
               className={[
                 "flex min-h-tap flex-col items-center justify-start gap-0.5 rounded-card border px-0.5 py-1 transition-colors",
-                "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self",
+                "focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self",
                 selected
                   ? "border-self bg-self text-paper"
                   : "border-transparent text-ink active:bg-sunk",
