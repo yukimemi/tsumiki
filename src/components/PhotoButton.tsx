@@ -33,7 +33,7 @@ export function PhotoButton(props: {
         className={[
           "relative inline-flex min-h-tap items-center justify-center gap-2 rounded-pill border-2 border-self px-4 text-sm font-bold text-self",
           "transition-colors active:bg-self/10",
-          "focus-within:outline-none focus-within:ring-2 focus-within:ring-self focus-within:ring-offset-2 focus-within:ring-offset-paper",
+          "focus-within:outline-hidden focus-within:ring-2 focus-within:ring-self focus-within:ring-offset-2 focus-within:ring-offset-paper",
           disabled || busy ? "pointer-events-none opacity-60" : "cursor-pointer",
         ].join(" ")}
       >

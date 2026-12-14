@@ -257,7 +257,7 @@ export function TaskManager(props: {
                       onClick={() =>
                         void handleClearManualFestival(task.id, dateKey)
                       }
-                      className="ml-0.5 rounded-pill px-1 text-muted hover:text-late focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self"
+                      className="ml-0.5 rounded-pill px-1 text-muted hover:text-late focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self"
                     >
                       ✕
                     </button>
@@ -390,7 +390,7 @@ export function TaskManager(props: {
                 type="button"
                 aria-expanded={showArchived}
                 onClick={() => setShowArchived(!showArchived)}
-                className="flex min-h-tap w-full items-center gap-2 rounded-card px-1 text-left text-base font-bold text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper"
+                className="flex min-h-tap w-full items-center gap-2 rounded-card px-1 text-left text-base font-bold text-ink focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper"
               >
                 <span className="flex-1">しまって ある やること</span>
                 <Badge>{archived.length}</Badge>

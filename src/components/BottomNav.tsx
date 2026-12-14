@@ -46,7 +46,7 @@ export function BottomNav({
               // tab lights up at once.
               end={item.to === "/"}
               className={({ isActive }) =>
-                `relative flex h-full min-h-tap flex-col items-center justify-center gap-0.5 rounded-card text-[11px] font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self ${
+                `relative flex h-full min-h-tap flex-col items-center justify-center gap-0.5 rounded-card text-[11px] font-bold transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self ${
                   isActive ? "text-self" : "text-muted"
                 }`
               }

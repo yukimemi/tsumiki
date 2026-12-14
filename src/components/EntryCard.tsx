@@ -58,7 +58,7 @@ export function EntryCard(props: {
         aria-label={`${entry.taskTitle} の コメントを みる`}
         className={`flex w-full items-center gap-3 text-left transition-colors active:bg-sunk ${
           compact ? "px-3 py-2" : "px-4 py-3"
-        } focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-self`}
+        } focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-self`}
       >
         {member ? (
           <Avatar info={member.info} size={compact ? "sm" : "md"} />
@@ -117,7 +117,7 @@ export function EntryCard(props: {
         <button
           type="button"
           onClick={() => props.onOpenComments()}
-          className={`inline-flex min-h-tap items-center gap-1 rounded-pill px-2 text-sm font-bold transition-colors active:bg-sunk focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self ${
+          className={`inline-flex min-h-tap items-center gap-1 rounded-pill px-2 text-sm font-bold transition-colors active:bg-sunk focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self ${
             unread ? "text-self" : "text-muted"
           }`}
           aria-label={

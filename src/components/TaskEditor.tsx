@@ -322,7 +322,7 @@ function draftOf(values: FormValues, members: Member[]): TaskDraft {
 
 const PICKER_CELL = [
   "grid min-h-tap place-items-center rounded-card border text-sm font-bold tabular-nums transition-colors",
-  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper",
+  "focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper",
 ].join(" ");
 
 function cellLook(selected: boolean): string {

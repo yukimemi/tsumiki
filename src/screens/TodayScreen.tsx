@@ -306,7 +306,7 @@ export function TodayScreen(): JSX.Element {
             <button
               type="button"
               onClick={() => setDateKey(today)}
-              className="min-h-tap rounded-pill border border-self/40 bg-self/10 px-4 text-sm font-bold text-self focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper"
+              className="min-h-tap rounded-pill border border-self/40 bg-self/10 px-4 text-sm font-bold text-self focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper"
             >
               きょう
             </button>
@@ -354,7 +354,7 @@ export function TodayScreen(): JSX.Element {
                 type="button"
                 aria-pressed={selected}
                 onClick={() => setPickedMemberId(member.uid)}
-                className={`flex min-h-tap flex-none items-center gap-2 rounded-pill border px-3 py-1 text-sm font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper ${
+                className={`flex min-h-tap flex-none items-center gap-2 rounded-pill border px-3 py-1 text-sm font-bold focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self focus-visible:ring-offset-2 focus-visible:ring-offset-paper ${
                   selected
                     ? "border-self bg-self/15 text-self"
                     : "border-rule bg-panel text-muted"
@@ -426,7 +426,7 @@ export function TodayScreen(): JSX.Element {
                         [group.key]: !open,
                       }))
                     }
-                    className="flex min-h-tap flex-1 items-center gap-2 rounded-card px-1 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self"
+                    className="flex min-h-tap flex-1 items-center gap-2 rounded-card px-1 text-left focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self"
                   >
                     <span aria-hidden="true" className="text-muted">
                       {open ? "▾" : "▸"}

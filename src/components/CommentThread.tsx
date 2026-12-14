@@ -156,7 +156,7 @@ export function CommentThread(props: {
               <button
                 type="button"
                 onClick={() => setReplyTo(comment)}
-                className="min-h-tap rounded-card px-2 text-xs font-bold text-self active:bg-sunk focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self"
+                className="min-h-tap rounded-card px-2 text-xs font-bold text-self active:bg-sunk focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self"
               >
                 へんしん
               </button>
@@ -164,7 +164,7 @@ export function CommentThread(props: {
                 <button
                   type="button"
                   onClick={() => void remove(comment)}
-                  className="min-h-tap rounded-card px-2 text-xs font-bold text-muted active:bg-sunk focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self"
+                  className="min-h-tap rounded-card px-2 text-xs font-bold text-muted active:bg-sunk focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self"
                 >
                   けす
                 </button>
@@ -230,7 +230,7 @@ export function CommentThread(props: {
                   replyToId: replyTo?.id,
                 })
               }
-              className="min-h-tap rounded-pill border border-rule bg-panel px-3 text-sm font-bold text-ink transition-colors active:bg-sunk disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-self"
+              className="min-h-tap rounded-pill border border-rule bg-panel px-3 text-sm font-bold text-ink transition-colors active:bg-sunk disabled:opacity-50 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-self"
             >
               {stamp.stamp ?? stamp.text}
             </button>

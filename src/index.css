@@ -23,9 +23,34 @@
  * prefers-reduced-motion both drive it to 0.
  */
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss" source(none);
+@source "../index.html";
+@source "./";
+@config "../tailwind.config.js";
+
+/*
+ * Tailwind v4 changed a few preflight defaults. Keep the v3 behaviour,
+ * written against the palette slots like everything else in this file.
+ */
+@layer base {
+  *,
+  ::before,
+  ::after,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--rule);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--muted);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
 
 /*
  * hiru — bright daylight, and the default.
