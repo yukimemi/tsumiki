@@ -5,7 +5,7 @@
   "main": "index.js",
   "engines": { "node": ">=22.24.0" },
   "dependencies": {
-    "@google-cloud/billing": "^6.2.0",
+    "@google-cloud/billing": "^6.3.1",
     "@google-cloud/functions-framework": "^5.0.5"
   }
 }
