@@ -1,24 +1,24 @@
 preset = "github.com/yukimemi/pj-presets:web-react-firebase"
-applied_at = "2026-09-03T13:27:38.9727844Z"
+applied_at = "2026-12-26T03:22:15.257416718Z"
 
 [[templates]]
 source = "github.com/yukimemi/pj-base"
-rev = "08989f887002780557cb6e0ce18141d7abf2c85e"
+rev = "4fc461379b7539f24276364805781838b92258a2"
 version = "0.18.0"
 
 [[templates]]
 source = "github.com/yukimemi/pj-pnpm"
-rev = "00962d56f4ebc7918ec1b70faba72610514945d3"
+rev = "ea441194f5af20266c9b07664d40b8517fb05138"
 version = "0.3.0"
 
 [[templates]]
 source = "github.com/yukimemi/pj-react-web"
-rev = "779044a9ecc55ef0d24800ed23ff8c3c2f7140b8"
-version = "0.2.0"
+rev = "c8336b952dd96a05c63ca4e04458bd0d6bb6449d"
+version = "0.3.0"
 
 [[templates]]
 source = "github.com/yukimemi/pj-firebase"
-rev = "6bc26276dd9b0b95cc94edbe37a3379b24834bbe"
+rev = "57e2279843d4ec18c158df04459f3c64e75ba542"
 version = "0.4.0"
 
 [vars]
@@ -43,10 +43,10 @@ content_hash = "486c974de88903113ed99b4e643432b7050e88f1031276f5263e8da7b43fe11e
 content_hash = "6d380d1ecc2f882c2011429d548a6f3c774b74f0c757d884453e4667172acc2a"
 
 [files.".github/workflows/apm-bump.yml"]
-content_hash = "0ac5ed2847ab6e1041e34209dcc2396a582722ea9537d03bd950e1db1851a4b7"
+content_hash = "1060fe98a399cc7d197fac1bfd514b060b68a6b024878f819a8395d0a8e326c2"
 
 [files.".github/workflows/ci.yml"]
-content_hash = "2860bd388a4b591beb34e390ed2ebacfc6025449fdb8f919a774907d555ecdc8"
+content_hash = "b76cef5efc3ebe4f98cef471f0e5c4b6c1ade4a299862e3396efd25c76c6f8b2"
 
 [files.".github/workflows/claude-review.yml"]
 content_hash = "4a8e47aabb3cdf2a59030d5194467022f0efb53bb1819d4495752020d10be773"
@@ -58,7 +58,7 @@ content_hash = "c83b52d5f483fdec494028b932facf98018500ce757718cc2e3703328688f5ad
 once_applied = true
 
 [files.".github/workflows/kata-apply.yml"]
-content_hash = "7000353151b01b5d14cb8f56e314b1a25b020e22bdf5842dcaf5686efb59facb"
+content_hash = "6f830e83fba4eb43b85d6476c2a41900218b7e59b64d86b623ec63e7f610fa9a"
 
 [files.".gitignore"]
 content_hash = "99ce77ba843c5bee84182b768f18a501f6e76eef3731eb0e899997b33b7c8468"
@@ -104,7 +104,7 @@ content_hash = "2ada1cf4347db9e98fadd67ca72cd9e29042c5bf6ab719d666b5d71f97663e81
 once_applied = true
 
 [files."postcss.config.js"]
-content_hash = "e32657baf631d7c5f4dc67b4b2ee0ec8e7d5b3c41860e09cddce7c0377cd80bc"
+content_hash = "5b0bc4c78be977cd81f947fb5563aaa7cc6d451e6f1c53a3260b7656a7144d20"
 
 [files."public/favicon.svg"]
 once_applied = true
